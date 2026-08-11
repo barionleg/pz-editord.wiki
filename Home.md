@@ -1,4 +1,4 @@
-[Welcome to the z-editord wiki!](https://github.com/barionleg/pz-editord/wiki/Home/)
+[Welcome to the Jsonpz-editord wiki!](https://github.com/barionleg/pz-editord/wiki/Home/)
 
 
 https://barionleg.github.io/pz-editord/pzindex.html
