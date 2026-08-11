@@ -7,4 +7,4 @@ https://barionleg.github.io/pz-editord/pzindex.html
 
 https://en.wikipedia.org/wiki/Z_notation
 
-<img width="954" height="412" alt="https://barionleg.github.io/Z-Editor/src/assets/Agendacumple_en_Z.svg"/>
+<img width="954" height="412" alt="image" src="https://barionleg.github.io/Z-Editor/src/assets/Agendacumple_en_Z.svg"/>
