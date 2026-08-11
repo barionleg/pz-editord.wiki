@@ -9,4 +9,4 @@ needed:
 
 https://en.wikipedia.org/wiki/Dance_notation
 
-or Zorn Notation 
+or [Zorn](https://en.wikipedia.org/wiki/Friedrich_Albert_Zorn) Notation 
